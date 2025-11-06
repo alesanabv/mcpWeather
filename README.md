@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides weather information.
 
+<a href="https://glama.ai/mcp/servers/@alesanabv/mcpWeather">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@alesanabv/mcpWeather/badge" alt="Weather Server MCP server" />
+</a>
+
 ## Installation
 
 ```bash
@@ -79,5 +83,3 @@ The server uses:
 - **MCP SDK**: `@modelcontextprotocol/sdk` v1.20.0
 - **Zod**: v3.23.8 (for parameter validation)
 - **TSX**: v4 (for running TypeScript)
-
-
